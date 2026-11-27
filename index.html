@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Złoty Senior - emerytury, dodatki i prawa seniora wytłumaczone po ludzku</title>
+<meta name="description" content="Złoty Senior: kanał YouTube i poradniki dla seniorów i ich bliskich. Emerytury, dodatki, ulgi, prawa seniora, zdrowie i praktyczne porady. Nowe odcinki we wtorki i piątki o 10:00.">
+<meta name="theme-color" content="#1F1815">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/fraunces-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" media="(max-aspect-ratio: 1/1)" imagesrcset="img/kuchnia-tel-720.webp 720w, img/kuchnia-tel-1220.webp 1220w" imagesizes="80vh" fetchpriority="high">
+<link rel="preload" as="image" media="(min-aspect-ratio: 1.0001/1)" imagesrcset="img/kuchnia-1024.webp 1024w, img/kuchnia-1600.webp 1600w, img/kuchnia-2000.webp 2000w, img/kuchnia-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Fraunces";font-weight:300 900;font-display:swap;src:url(fonts/fraunces-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Fraunces";font-weight:300 900;font-display:swap;src:url(fonts/fraunces-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/source-sans-3.woff2) format("woff2")}
+:root{
+  --zloto:#A87A2E;--zloto-c:#7E5A1C;--zloto-j:#D9B565;
+  --pom:#E87628;--pom-c:#B44D12;
+  --tx:#1F1815;--tx2:#4A423D;
+  --sz:#F2F3F5;--li:#DEE0E4;
+  --ciem:#1F1815;
+  --hh:72px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh);font-size:100%}
+html.a2{font-size:112.5%} html.a3{font-size:125%}
+body{margin:0;background:#fff;color:var(--tx);font:400 1.25rem/1.6 "Source Sans 3",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:800;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.2vw,3rem)}
+h3{font-size:1.45rem;font-weight:700}
+p{margin:0 0 1em}
+.wrap{width:min(1240px,100% - 40px);margin:0 auto}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--pom);outline-offset:3px}
+
+/* znak: slonce z logo */
+.slonce{width:30px;height:30px;color:var(--zloto);flex:none}
+
+/* przyciski */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:3.5rem;padding:.75rem 1.6rem;border-radius:12px;font-weight:700;font-size:1.15rem;text-decoration:none;border:2px solid transparent;cursor:pointer;line-height:1.2;transition:background .2s,transform .2s}
+.btn:active{transform:translateY(1px)}
+.btn-pom{background:var(--pom);color:var(--tx)}
+.btn-pom:hover{background:#F28A3E}
+.btn-bialy{background:#fff;color:var(--tx)}
+.btn-bialy:hover{background:#FFF3E8}
+.btn-obrys{border-color:var(--tx);color:var(--tx);background:#fff}
+.btn-obrys:hover{background:var(--sz)}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+
+/* naglowek */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--hh);background:rgba(255,255,255,.97);border-bottom:1px solid var(--li);backdrop-filter:saturate(1.2) blur(6px)}
+.top .wrap{height:100%;display:flex;align-items:center;gap:20px}
+.marka{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.marka img{width:48px;height:48px}
+.marka b{font-family:"Fraunces",serif;font-weight:800;font-size:1.5rem;letter-spacing:-.01em;white-space:nowrap}
+.menu{display:flex;gap:4px}
+.menu a{font-weight:600;font-size:1.1rem;text-decoration:none;padding:10px 14px;border-radius:10px}
+.menu a:hover{background:var(--sz)}
+.menu a[aria-current]{box-shadow:inset 0 -3px 0 var(--zloto)}
+.litery{display:flex;border:1px solid var(--li);border-radius:12px;overflow:hidden}
+.litery button{font:700 1rem "Fraunces",serif;background:#fff;border:0;min-width:46px;height:44px;cursor:pointer;color:var(--tx)}
+.litery button+button{border-left:1px solid var(--li)}
+.litery button[aria-pressed="true"]{background:var(--tx);color:#fff}
+.litery button:nth-child(2){font-size:1.15rem}.litery button:nth-child(3){font-size:1.3rem}
+.top .btn{min-height:46px;padding:.5rem 1.1rem;font-size:1.05rem}
+.burger{display:none;background:none;border:1px solid var(--li);border-radius:12px;width:48px;height:46px;cursor:pointer;align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2.5px;background:var(--tx);border-radius:2px;position:relative;content:""}
+.burger span::before{position:absolute;top:-7px}.burger span::after{position:absolute;top:7px}
+.mmenu{display:none}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:calc(var(--hh) + 40px) 0 56px}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:50% 28%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(24,17,12,.9) 0%,rgba(24,17,12,.74) 30%,rgba(24,17,12,.25) 52%,rgba(24,17,12,0) 66%),linear-gradient(90deg,rgba(24,17,12,.45) 0%,rgba(24,17,12,0) 55%)}
+.hero .wrap{position:relative;z-index:2}
+.hero-txt{max-width:1080px}
+.hero h1{font-size:clamp(2.6rem,4.1vw,4.4rem);font-weight:800;margin-bottom:20px;max-width:17em;text-wrap:balance}
+.hero .lead{font-size:clamp(1.25rem,1.5vw,1.45rem);line-height:1.55;max-width:760px;margin-bottom:30px;color:#F6EFE8}
+.hero .przyc{display:flex;flex-wrap:wrap;align-items:center;gap:14px 14px}
+.hero .termin{margin:0 0 0 18px}
+.termin{display:flex;align-items:center;gap:12px;font-size:1.15rem;font-weight:600;color:#fff}
+.termin .slonce{color:var(--zloto-j);width:34px;height:34px}
+
+/* sekcje */
+section{padding:clamp(64px,8vw,112px) 0}
+.sz{background:var(--sz)}
+.glowa{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.glowa h2{display:flex;align-items:center;gap:14px}
+.glowa p{max-width:560px;margin:12px 0 0;color:var(--tx2)}
+
+/* najnowszy odcinek */
+.nowy{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.nowy .foto{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/2}
+.nowy .foto img{width:100%;height:100%;object-fit:cover}
+.znacznik{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--pom-c);font-size:1.1rem;margin-bottom:14px}
+.znacznik i{width:12px;height:12px;border-radius:50%;background:var(--pom);box-shadow:0 0 0 5px rgba(232,118,40,.2)}
+.nowy h2{font-size:clamp(1.9rem,3.4vw,2.7rem);margin-bottom:18px}
+.nowy .opis{color:var(--tx2);margin-bottom:28px}
+.nowy .przyc{display:flex;flex-wrap:wrap;gap:12px}
+.meta{font-size:1.05rem;color:var(--tx2);margin-bottom:10px}
+
+/* cztery tematy - cztery promienie */
+.tematy{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.temat{background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;border:1px solid var(--li);transition:transform .25s,box-shadow .25s}
+.temat:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(31,24,21,.1)}
+.temat img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.temat div{padding:22px 22px 26px;position:relative}
+.temat .nr{font:700 1rem "Fraunces",serif;color:var(--zloto-c);display:block;margin-bottom:6px}
+.temat h3{margin-bottom:10px}
+.temat p{font-size:1.1rem;color:var(--tx2);margin:0}
+
+/* karuzela odcinkow */
+.karuzela{position:relative}
+.tor{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 72px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px;cursor:grab}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.odc{scroll-snap-align:start;text-decoration:none;display:flex;flex-direction:column}
+.odc img{border-radius:14px;aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:14px;pointer-events:none}
+.odc .meta{margin:0 0 6px;font-size:1rem}
+.odc h3{font-size:1.25rem;line-height:1.25}
+.strz{display:flex;gap:10px}
+.strz button{width:54px;height:54px;border-radius:50%;border:2px solid var(--tx);background:#fff;cursor:pointer;display:grid;place-items:center}
+.strz button:disabled{opacity:.3;cursor:default}
+.strz svg{width:22px;height:22px}
+.licznik{font-weight:600;color:var(--tx2);font-size:1.05rem;margin-top:18px}
+
+/* dla rodziny - ciemna sekcja */
+.rodzina{background:var(--ciem);color:#fff;position:relative;overflow:hidden}
+.rodzina .uklad{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.rodzina .foto{border-radius:18px;overflow:hidden;position:relative}
+.rodzina .foto::after{content:"";position:absolute;inset:14px;border:2px solid rgba(217,181,101,.75);border-radius:12px;pointer-events:none}
+.rodzina h2{color:#fff;margin-bottom:22px}
+.rodzina .cyt{font-family:"Fraunces",serif;font-size:clamp(1.5rem,2.4vw,1.95rem);line-height:1.3;color:var(--zloto-j);margin-bottom:22px;font-weight:600}
+.rodzina p{color:#E9E2DA}
+.dziel{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.dziel .btn{background:#fff;color:var(--tx)}
+.dziel .btn:hover{background:#FFF3E8}
+.dziel .wa{background:#25D366;color:#0B2E17}
+.dziel .wa:hover{background:#3BE07A}
+.promienie{position:absolute;right:-180px;top:-180px;width:520px;height:520px;color:rgba(217,181,101,.07);pointer-events:none}
+
+/* poradniki na pismie */
+.lista{border-top:2px solid var(--tx)}
+.wiersz{display:grid;grid-template-columns:150px 1fr auto;gap:28px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--li);text-decoration:none}
+.wiersz:hover h3{text-decoration:underline;text-decoration-color:var(--pom);text-underline-offset:5px}
+.wiersz time{font-weight:600;color:var(--tx2);font-size:1.05rem}
+.wiersz h3{font-size:1.4rem;margin-bottom:8px}
+.wiersz .zrodla{display:flex;gap:8px;align-items:flex-start;font-size:1.02rem;color:#2E6B33;margin:0}
+.wiersz .zrodla svg{width:18px;height:18px;flex:none;margin-top:4px}
+.wiersz .kat{font-weight:700;color:var(--zloto-c);font-size:1rem;white-space:nowrap}
+
+/* sciagi */
+.sciagi{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.zapis{background:#fff;border-radius:18px;padding:clamp(26px,3.5vw,44px);border:1px solid var(--li)}
+.zapis h3{font-size:1.7rem;margin-bottom:12px}
+.zapis label{display:block;font-weight:700;margin:22px 0 8px}
+.zapis input{width:100%;font:inherit;font-size:1.25rem;padding:14px 16px;border:2px solid #8A847F;border-radius:12px;min-height:3.5rem}
+.zapis input:focus{border-color:var(--pom);outline:none;box-shadow:0 0 0 4px rgba(232,118,40,.25)}
+.zapis .btn{width:100%;margin-top:18px}
+.zapis small{display:block;margin-top:14px;font-size:1rem;color:var(--tx2);line-height:1.5}
+.pdfy{list-style:none;margin:0;padding:0}
+.pdfy li{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--li)}
+.pdfy li:first-child{padding-top:0}
+.kartka{width:56px;height:72px;border:2px solid var(--zloto);border-radius:6px;display:grid;place-items:center;font:700 .85rem "Fraunces",serif;color:var(--zloto-c);background:#fff;position:relative}
+.kartka::after{content:"";position:absolute;right:-2px;top:-2px;width:14px;height:14px;background:var(--sz);border-left:2px solid var(--zloto);border-bottom:2px solid var(--zloto);border-radius:0 0 0 4px}
+.pdfy b{display:block;font-size:1.2rem;line-height:1.3}
+.pdfy span{font-size:1.05rem;color:var(--tx2)}
+.bez-maila{margin-top:24px;font-size:1.1rem;color:var(--tx2)}
+
+/* o mnie */
+.omnie{display:grid;grid-template-columns:auto 1fr;gap:clamp(36px,6vw,96px);align-items:center}
+.pierscien{position:relative;width:clamp(240px,28vw,360px);aspect-ratio:1;border-radius:50%;padding:16px;background:radial-gradient(circle,#fff 62%,transparent 63%)}
+.pierscien::before{content:"";position:absolute;inset:0;border-radius:50%;border:4px solid var(--zloto)}
+.pierscien::after{content:"";position:absolute;inset:9px;border-radius:50%;border:1.5px solid var(--zloto-j)}
+.pierscien img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.omnie h2{margin-bottom:8px}
+.omnie .rola{font-weight:600;color:var(--zloto-c);margin-bottom:24px;font-size:1.15rem}
+.zasada{border-left:4px solid var(--pom);padding:6px 0 6px 22px;margin:28px 0 0;font-family:"Fraunces",serif;font-size:1.4rem;line-height:1.35;font-weight:600}
+
+/* stopka */
+.stopka{background:#16110E;color:#CFC6BD;padding:64px 0 28px;font-size:1.1rem}
+.stopka .kol{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;margin-bottom:44px}
+.stopka .marka b{color:#fff}
+.stopka p{margin:16px 0 0;max-width:420px}
+.stopka h3{font-size:1.15rem;color:#fff;margin-bottom:14px;font-family:"Source Sans 3",sans-serif;font-weight:700}
+.stopka ul{list-style:none;margin:0;padding:0}
+.stopka li{margin-bottom:8px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff;text-decoration:underline}
+.stopka .dol{border-top:1px solid #3A322C;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;font-size:1rem}
+
+/* cookies */
+.cookies{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:720px;margin:0 auto;background:#fff;border:1px solid var(--li);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:14px 16px;display:flex;align-items:center;gap:14px;font-size:1rem;line-height:1.4}
+.cookies [hidden],.cookies[hidden]{display:none}
+.cookies p{margin:0;flex:1}
+.cookies .btn{min-height:44px;padding:.4rem 1rem;font-size:1rem}
+
+/* znak Wylinki */
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+/* responsywnosc */
+@media (max-width:1180px){
+  .menu{display:none}
+  .burger{display:inline-flex}
+  .mmenu{position:fixed;inset:var(--hh) 0 auto 0;background:#fff;border-bottom:1px solid var(--li);padding:10px 20px 22px;z-index:49;box-shadow:0 16px 30px rgba(0,0,0,.08)}
+  .mmenu.otw{display:block}
+  .mmenu a{display:block;font-size:1.3rem;font-weight:600;text-decoration:none;padding:14px 4px;border-bottom:1px solid var(--li)}
+  .mmenu .btn{display:flex;margin-top:18px;border:0}
+  .tematy{grid-template-columns:repeat(2,1fr)}
+  .tor{grid-auto-columns:calc((100% - 48px)/3)}
+}
+@media (max-width:860px){
+  .top .btn-pom{display:none}
+  .nowy,.rodzina .uklad,.sciagi{grid-template-columns:1fr}
+  .tor{grid-auto-columns:calc((100% - 24px)/2)}
+  .omnie{grid-template-columns:1fr;justify-items:start}
+  .stopka .kol{grid-template-columns:1fr 1fr}
+  .stopka .kol>div:first-child{grid-column:1/-1}
+  .wiersz{grid-template-columns:1fr;gap:6px}
+  .wiersz .kat{order:-1}
+}
+@media (max-width:600px){
+  :root{--hh:64px}
+  body{font-size:1.2rem}
+  .wrap{width:calc(100% - 32px)}
+  .marka img{width:40px;height:40px}
+  .marka b{font-size:1.15rem}
+  .top .wrap{gap:10px}
+  .litery button{min-width:34px;height:40px;font-size:.95rem}.litery button:nth-child(2){font-size:1.05rem}.litery button:nth-child(3){font-size:1.15rem}
+  .burger{height:42px;width:44px}
+  .hero{align-items:flex-end;min-height:100svh;padding:calc(var(--hh) + 24px) 0 28px}
+  .hero{background:#18110C}
+  .hero picture{inset:0 0 auto 0;height:64%}
+  .hero picture img{position:absolute;inset:0;object-position:50% 20%}
+  .hero::after{background:linear-gradient(180deg,rgba(24,17,12,0) 0%,rgba(24,17,12,0) 30%,rgba(24,17,12,.72) 46%,#18110C 64%,#18110C 100%)}
+  .hero h1{font-size:clamp(2.1rem,9.4vw,2.6rem);margin-bottom:14px}
+  .hero .lead{font-size:1.15rem;margin-bottom:24px}
+  .hero .przyc{flex-direction:column;align-items:stretch;gap:10px}
+  .hero .termin{margin:10px 0 0}
+  .hero .btn{width:100%;min-height:3.3rem}
+  .termin{font-size:1.05rem}
+  .termin .slonce{width:28px;height:28px}
+  .tematy{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:80%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px 6px;scroll-padding:0 16px}
+  .tematy::-webkit-scrollbar{display:none}
+  .temat{scroll-snap-align:start}
+  .promienie{display:none}
+  .tor{grid-auto-columns:84%;gap:16px}
+  .strz{display:none}
+  .stopka .kol{grid-template-columns:1fr 1fr;gap:28px}
+  .cookies{flex-wrap:wrap;left:10px;right:10px;bottom:10px}
+  .cookies p{flex-basis:100%}
+}
+@media (max-width:600px) and (max-height:700px){
+  .hero h1{font-size:2rem}
+  .hero .lead{font-size:1.08rem;margin-bottom:24px}
+  .hero picture{height:52%}
+  .hero picture img{object-position:50% 12%}
+  .hero::after{background:linear-gradient(180deg,rgba(24,17,12,0) 0%,rgba(24,17,12,0) 26%,rgba(24,17,12,.75) 40%,#18110C 52%,#18110C 100%)}
+  .hero .termin{display:none}
+}
+@media (max-width:380px){
+  .marka{gap:8px}
+  .marka img{width:36px;height:36px}
+  .marka b{font-size:1.05rem}
+  .litery button{min-width:31px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="slonce" viewBox="0 0 64 64"><circle cx="32" cy="32" r="9" fill="currentColor"/><g fill="currentColor"><path d="M32 4l2.4 14h-4.8z"/><path d="M32 60l-2.4-14h4.8z"/><path d="M4 32l14-2.4v4.8z"/><path d="M60 32l-14 2.4v-4.8z"/><path d="M12.2 12.2l11.6 8.2-3.4 3.4z"/><path d="M51.8 51.8l-11.6-8.2 3.4-3.4z"/><path d="M51.8 12.2l-8.2 11.6-3.4-3.4z"/><path d="M12.2 51.8l8.2-11.6 3.4 3.4z"/><path d="M21.3 6.2l5.3 12.4-3.1 1.2z" opacity=".75"/><path d="M42.7 57.8l-5.3-12.4 3.1-1.2z" opacity=".75"/><path d="M57.8 21.3l-12.4 5.3-1.2-3.1z" opacity=".75"/><path d="M6.2 42.7l12.4-5.3 1.2 3.1z" opacity=".75"/><path d="M42.7 6.2l-3.9 12.9-3.1-1.2z" opacity=".75"/><path d="M21.3 57.8l3.9-12.9 3.1 1.2z" opacity=".75"/><path d="M57.8 42.7l-12.9-3.9 1.2-3.1z" opacity=".75"/><path d="M6.2 21.3l12.9 3.9-1.2 3.1z" opacity=".75"/></g></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marka" href="#" aria-label="Złoty Senior, strona główna"><img src="img/logo-96.webp" width="48" height="48" alt=""><b>Złoty Senior</b></a>
+    <nav class="menu" aria-label="Menu główne">
+      <a href="#" aria-current="page">Start</a>
+      <a href="#odcinki">Filmy</a>
+      <a href="#poradniki">Poradniki</a>
+      <a href="#sciagi">Ściągi PDF</a>
+      <a href="#rodzina">Dla rodziny</a>
+      <a href="#o-mnie">O mnie</a>
+    </nav>
+    <div class="litery" role="group" aria-label="Wielkość liter">
+      <button type="button" data-a="1" aria-pressed="true" aria-label="Litery normalne">A</button>
+      <button type="button" data-a="2" aria-pressed="false" aria-label="Litery większe">A+</button>
+      <button type="button" data-a="3" aria-pressed="false" aria-label="Litery największe">A++</button>
+    </div>
+    <a class="btn btn-pom" href="#sciagi">Darmowe ściągi PDF</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mmenu" aria-label="Otwórz menu"><span></span></button>
+  </div>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="Menu">
+  <a href="#odcinki">Filmy</a>
+  <a href="#poradniki">Poradniki</a>
+  <a href="#sciagi">Ściągi PDF</a>
+  <a href="#rodzina">Dla rodziny</a>
+  <a href="#o-mnie">O mnie</a>
+  <a class="btn btn-pom" href="#sciagi">Darmowe ściągi PDF</a>
+</nav>
+
+<main id="tresc">
+<section class="hero" aria-labelledby="h1">
+  <picture>
+    <source media="(max-aspect-ratio: 1/1)" srcset="img/kuchnia-tel-720.webp 720w, img/kuchnia-tel-1220.webp 1220w" sizes="80vh">
+    <img src="img/kuchnia-1600.webp" srcset="img/kuchnia-640.webp 640w, img/kuchnia-1024.webp 1024w, img/kuchnia-1600.webp 1600w, img/kuchnia-2000.webp 2000w, img/kuchnia-2560.webp 2560w" sizes="100vw" width="2560" height="1707" alt="Starsze małżeństwo pije kawę przy kuchennym stole" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <div class="hero-txt">
+      <h1 id="h1">Finanse i prawa seniora wytłumaczone po ludzku</h1>
+      <p class="lead">Co tydzień jeden temat: jak odzyskać należne dodatki, nie dać się drożyźnie i rozpoznać oszusta. Z liczbami, przepisami i wzorami wniosków. Dla seniorów i ich bliskich.</p>
+      <div class="przyc">
+        <a class="btn btn-pom" href="https://youtube.com/@ZLOTYSENIORTV" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg>Oglądaj na YouTube</a>
+        <a class="btn btn-bialy" href="#sciagi">Darmowe ściągi PDF</a>
+        <p class="termin"><svg class="slonce" aria-hidden="true"><use href="#slonce"/></svg>Nowe odcinki we wtorki i piątki o 10:00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="nowy-sek" aria-labelledby="h-nowy">
+  <div class="wrap nowy">
+    <div class="foto"><img src="img/laptop-1000.webp" srcset="img/laptop-640.webp 640w, img/laptop-1000.webp 1000w, img/laptop-1400.webp 1400w" sizes="(max-width:860px) 100vw, 52vw" width="1400" height="933" alt="Starsze małżeństwo ogląda film na laptopie" loading="lazy"></div>
+    <div>
+      <span class="znacznik"><i></i>Najnowszy odcinek</span>
+      <p class="meta">Odcinek 15 · Praktyczne porady</p>
+      <h2 id="h-nowy">Babciu, nie kupuj mi tego. Prezenty, które wnuki chowają do szafy</h2>
+      <p class="opis">Pięć prezentów, które lądują w szafie, co naprawdę ucieszy wnuka w każdym wieku, koperta z pieniędzmi i limit 36 120 zł, prezent dla dorosłych dzieci bez drugiego dna i prezent za 20 zł, który zostaje na całe życie.</p>
+      <div class="przyc">
+        <a class="btn btn-pom" href="https://youtu.be/sE0pLcvENDY" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg>Obejrzyj odcinek</a>
+        <a class="btn btn-obrys" href="#sciagi">Lista prezentów i bony na maila</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sz" aria-labelledby="h-tematy">
+  <div class="wrap">
+    <div class="glowa">
+      <div>
+        <h2 id="h-tematy"><svg class="slonce" aria-hidden="true"><use href="#slonce"/></svg>Cztery tematy, same konkrety</h2>
+        <p>Każdy odcinek to jedna sprawa: z liczb, z ustaw i z wniosków, które naprawdę da się złożyć.</p>
+      </div>
+    </div>
+    <div class="tematy">
+      <a class="temat" href="#poradniki"><img src="img/odc-E8YHyOi2n1Y-480.webp" width="480" height="270" alt="Miniatura odcinka Kalendarz emeryta 2027" loading="lazy"><div><span class="nr">I</span><h3>Finanse</h3><p>Emerytury, waloryzacje, PIT, oszczędzanie i wydatki. Prostym językiem ekonomisty.</p></div></a>
+      <a class="temat" href="#poradniki"><img src="img/odc-fBg_GPPuISc-480.webp" width="480" height="270" alt="Miniatura odcinka Drabina przywilejów seniora" loading="lazy"><div><span class="nr">II</span><h3>Prawa seniora</h3><p>Dodatki, ulgi, ZUS, urzędy i ochrona przed oszustami. Z gotowymi wzorami wniosków.</p></div></a>
+      <a class="temat" href="#poradniki"><img src="img/odc-NuhAkvSznsg-480.webp" width="480" height="270" alt="Miniatura odcinka o lekach i literze S na recepcie" loading="lazy"><div><span class="nr">III</span><h3>Zdrowie</h3><p>Leki, NFZ, sanatorium i opieka. Co przysługuje i jak to załatwić, bez żargonu.</p></div></a>
+      <a class="temat" href="#poradniki"><img src="img/odc-WipQm_FQ_UI-480.webp" width="480" height="270" alt="Miniatura odcinka o ustawieniu kaloryfera" loading="lazy"><div><span class="nr">IV</span><h3>Praktyczne porady</h3><p>Dom, rachunki i codzienne sprawy, od ogrzewania po umowy. Rozwiązania na już.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="odcinki" aria-labelledby="h-odc">
+  <div class="wrap">
+    <div class="glowa">
+      <div>
+        <h2 id="h-odc"><svg class="slonce" aria-hidden="true"><use href="#slonce"/></svg>Poprzednie odcinki</h2>
+        <p>Przesuń palcem albo myszką. Każdy film ma ściągę do druku.</p>
+      </div>
+      <div class="strz"><button type="button" class="wstecz" aria-label="Poprzednie odcinki"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="dalej" aria-label="Następne odcinki"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+    </div>
+    <div class="karuzela">
+      <div class="tor" tabindex="0" aria-label="Lista odcinków">
+        <a class="odc" href="https://youtu.be/voQi59o2qcw" rel="noopener"><img src="img/odc-voQi59o2qcw-480.webp" srcset="img/odc-voQi59o2qcw-480.webp 480w, img/odc-voQi59o2qcw-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 14 · Finanse</p><h3>Emerytura 2027: 7 zmian, które musisz znać</h3></a>
+        <a class="odc" href="https://youtu.be/NuhAkvSznsg" rel="noopener"><img src="img/odc-NuhAkvSznsg-480.webp" srcset="img/odc-NuhAkvSznsg-480.webp 480w, img/odc-NuhAkvSznsg-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 13 · Zdrowie</p><h3>Co Ci się należy u lekarza i w aptece po 60, 65 i 75 roku życia</h3></a>
+        <a class="odc" href="https://youtu.be/Pw0uTR3nWOA" rel="noopener"><img src="img/odc-Pw0uTR3nWOA-480.webp" srcset="img/odc-Pw0uTR3nWOA-480.webp 480w, img/odc-Pw0uTR3nWOA-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 12 · Finanse</p><h3>Paragon z apteki nie wystarczy: 5 rzeczy przed 31 grudnia</h3></a>
+        <a class="odc" href="https://youtu.be/WuYQlWKRQf0" rel="noopener"><img src="img/odc-WuYQlWKRQf0-480.webp" srcset="img/odc-WuYQlWKRQf0-480.webp 480w, img/odc-WuYQlWKRQf0-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 11 · Zdrowie</p><h3>Kolejka do sanatorium NFZ: jak sprawdzić i pojechać szybciej</h3></a>
+        <a class="odc" href="https://youtu.be/WipQm_FQ_UI" rel="noopener"><img src="img/odc-WipQm_FQ_UI-480.webp" srcset="img/odc-WipQm_FQ_UI-480.webp 480w, img/odc-WipQm_FQ_UI-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 10 · Praktyczne porady</p><h3>Na jaką cyfrę ustawić kaloryfer? Większość robi to źle</h3></a>
+        <a class="odc" href="https://youtu.be/g7ABhzADqw4" rel="noopener"><img src="img/odc-g7ABhzADqw4-480.webp" srcset="img/odc-g7ABhzADqw4-480.webp 480w, img/odc-g7ABhzADqw4-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 9 · Finanse i prawa seniora</p><h3>Darowizna czy dożywocie? Syn zażądał 150 tys. zł i miał prawo</h3></a>
+        <a class="odc" href="https://youtu.be/E8YHyOi2n1Y" rel="noopener"><img src="img/odc-E8YHyOi2n1Y-480.webp" srcset="img/odc-E8YHyOi2n1Y-480.webp 480w, img/odc-E8YHyOi2n1Y-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 8 · Finanse</p><h3>Ile dostaniesz od ZUS w 2027? Kalendarz emeryta</h3></a>
+        <a class="odc" href="https://youtu.be/31VNz0T9ZeI" rel="noopener"><img src="img/odc-31VNz0T9ZeI-480.webp" srcset="img/odc-31VNz0T9ZeI-480.webp 480w, img/odc-31VNz0T9ZeI-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 7 · Prawa seniora</p><h3>Opłata za grób po 20 latach: kiedy nie musisz płacić</h3></a>
+        <a class="odc" href="https://youtu.be/RvAndg9CsVo" rel="noopener"><img src="img/odc-RvAndg9CsVo-480.webp" srcset="img/odc-RvAndg9CsVo-480.webp 480w, img/odc-RvAndg9CsVo-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 6 · Finanse i prawa seniora</p><h3>Świadczenie wspierające: nawet 4353 zł co miesiąc</h3></a>
+        <a class="odc" href="https://youtu.be/fBg_GPPuISc" rel="noopener"><img src="img/odc-fBg_GPPuISc-480.webp" srcset="img/odc-fBg_GPPuISc-480.webp 480w, img/odc-fBg_GPPuISc-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 5 · Finanse i prawa seniora</p><h3>Co się należy emerytowi po 60, 65, 70 i 75 roku życia</h3></a>
+        <a class="odc" href="https://youtu.be/vw0jirpgb-k" rel="noopener"><img src="img/odc-vw0jirpgb-k-480.webp" srcset="img/odc-vw0jirpgb-k-480.webp 480w, img/odc-vw0jirpgb-k-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 4 · Finanse i prawa seniora</p><h3>Subkonto w ZUS: 659 mln zł czeka na rodziny</h3></a>
+        <a class="odc" href="https://youtu.be/FqPFituXPw4" rel="noopener"><img src="img/odc-FqPFituXPw4-480.webp" srcset="img/odc-FqPFituXPw4-480.webp 480w, img/odc-FqPFituXPw4-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 3 · Finanse i prawa seniora</p><h3>Straszą seniorów. Sprawdziłem 5 nagłówków</h3></a>
+        <a class="odc" href="https://youtu.be/eppzEq-V7_g" rel="noopener"><img src="img/odc-eppzEq-V7_g-480.webp" srcset="img/odc-eppzEq-V7_g-480.webp 480w, img/odc-eppzEq-V7_g-800.webp 800w" sizes="(max-width:600px) 84vw, 300px" width="480" height="270" alt="" loading="lazy"><p class="meta">Odcinek 1 · Finanse i prawa seniora</p><h3>Co się stanie z Twoimi pieniędzmi po śmierci</h3></a>
+      </div>
+      <p class="licznik" aria-live="polite"><span class="ile">1-4</span> z 13 · <a href="https://youtube.com/@ZLOTYSENIORTV" rel="noopener">wszystkie odcinki na YouTube</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="rodzina" id="rodzina" aria-labelledby="h-rodz">
+  <svg class="promienie" aria-hidden="true"><use href="#slonce"/></svg>
+  <div class="wrap uklad">
+    <div class="foto"><img src="img/list-1000.webp" srcset="img/list-640.webp 640w, img/list-1000.webp 1000w, img/list-1400.webp 1400w" sizes="(max-width:860px) 100vw, 50vw" width="1400" height="934" alt="Uśmiechnięte starsze małżeństwo czyta razem pismo" loading="lazy"></div>
+    <div>
+      <h2 id="h-rodz">Masz rodziców lub dziadków na emeryturze?</h2>
+      <p class="cyt">Najwięcej pieniędzy seniorzy tracą przez jedno: nikt im nie powiedział.</p>
+      <p>O dodatkach, o terminach, o nowych oszustwach. Wyślij im tę stronę. To zajmie 10 sekund, a może być warte kilkaset złotych miesięcznie.</p>
+      <div class="dziel">
+        <a class="btn wa" href="https://wa.me/?text=Mamo%2C%20Tato%2C%20zobaczcie%20t%C4%99%20stron%C4%99.%20Prostym%20j%C4%99zykiem%20o%20emeryturach%2C%20dodatkach%20i%20oszustwach%3A%20https%3A%2F%2Fzlotysenior.pl" rel="noopener">Wyślij na WhatsApp</a>
+        <a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fzlotysenior.pl" rel="noopener">Udostępnij na Facebooku</a>
+        <a class="btn" href="mailto:?subject=Strona%20dla%20Ciebie%2C%20Z%C5%82oty%20Senior&amp;body=https%3A%2F%2Fzlotysenior.pl">Wyślij e-mailem</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="poradniki" aria-labelledby="h-por">
+  <div class="wrap">
+    <div class="glowa">
+      <div>
+        <h2 id="h-por"><svg class="slonce" aria-hidden="true"><use href="#slonce"/></svg>Konkret na piśmie, do wydrukowania</h2>
+        <p>Wszystko, o czym mówię na filmach, rozpisane krok po kroku. Przy każdym poradniku data stanu prawnego i źródła.</p>
+      </div>
+      <a class="btn btn-obrys" href="#poradniki">Wszystkie poradniki (17)</a>
+    </div>
+    <div class="lista">
+      <a class="wiersz" href="#poradniki"><time datetime="2026-11-22">22 listopada 2026</time><div><h3>Emerytura 2027: 7 zmian, które musisz znać</h3><p class="zrodla"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Stan prawny: 22.11.2026 · ZUS, gov.pl, ustawa o rencie wdowiej, projekt budżetu 2027</p></div><span class="kat">Finanse</span></a>
+      <a class="wiersz" href="#poradniki"><time datetime="2026-11-17">17 listopada 2026</time><div><h3>Drabina zdrowia 2026: co Ci się należy u lekarza i w aptece po 60, 65 i 75 roku życia</h3><p class="zrodla"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Stan prawny: 7.11.2026 · NFZ, Ministerstwo Zdrowia, pacjent.gov.pl</p></div><span class="kat">Zdrowie</span></a>
+      <a class="wiersz" href="#poradniki"><time datetime="2026-11-13">13 listopada 2026</time><div><h3>Ulgi w PIT dla emeryta 2026: paragon z apteki nie wystarczy</h3><p class="zrodla"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Stan prawny: 5.11.2026 · ustawa o PIT, podatki.gov.pl, interpretacja KIS</p></div><span class="kat">Finanse</span></a>
+      <a class="wiersz" href="#poradniki"><time datetime="2026-11-10">10 listopada 2026</time><div><h3>Kolejka do sanatorium NFZ: jak sprawdzić i pojechać szybciej</h3><p class="zrodla"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Stan prawny: listopad 2026 · NFZ, Ministerstwo Zdrowia, ustawa o PIT</p></div><span class="kat">Zdrowie</span></a>
+      <a class="wiersz" href="#poradniki"><time datetime="2026-11-03">3 listopada 2026</time><div><h3>Darowizna czy dożywocie? Jak przepisać mieszkanie na dziecko i nie wpaść w pięć pułapek</h3><p class="zrodla"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Stan prawny: 2.11.2026 · Kodeks cywilny, Sąd Najwyższy</p></div><span class="kat">Prawa seniora</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sz" id="sciagi" aria-labelledby="h-sc">
+  <div class="wrap sciagi">
+    <div>
+      <h2 id="h-sc" style="display:flex;align-items:center;gap:14px;margin-bottom:16px"><svg class="slonce" aria-hidden="true"><use href="#slonce"/></svg>Darmowe ściągi do druku</h2>
+      <p style="color:var(--tx2)">Wszystkie 17 ściąg wyślę na maila. Za darmo, bez zakładania konta. Format A4, duża czcionka.</p>
+      <form class="zapis" onsubmit="event.preventDefault();this.querySelector('small').textContent='To podgląd strony - formularz zapisu zostanie podłączony do Państwa listy MailerLite.';">
+        <h3>Wyślij mi ściągi</h3>
+        <p style="margin:0;color:var(--tx2)">Od stycznia zmienią się kwoty i przepisy. Wyślę też zaktualizowane ściągi i co tydzień jedną nową.</p>
+        <label for="imie">Imię</label>
+        <input id="imie" name="imie" autocomplete="given-name">
+        <label for="mail">Adres e-mail</label>
+        <input id="mail" name="mail" type="email" autocomplete="email" inputmode="email">
+        <button class="btn btn-pom" type="submit">Wyślij mi ściągi</button>
+        <small>Wypisać się można jednym kliknięciem w każdym mailu.</small>
+      </form>
+    </div>
+    <div>
+      <ul class="pdfy">
+        <li><span class="kartka" aria-hidden="true">PDF</span><div><b>Lista prezentów dla wnuków i dzieci + bony do wycięcia</b><span>3 strony · co kupić w jakim wieku i 6 bonów na wspólny czas</span></div></li>
+        <li><span class="kartka" aria-hidden="true">PDF</span><div><b>Emerytura 2027, ściąga</b><span>2 strony · kalendarz 2027, renta wdowia, tabela waloryzacji</span></div></li>
+        <li><span class="kartka" aria-hidden="true">PDF</span><div><b>Drabina zdrowia, ściąga</b><span>3 strony · ceny szczepionek, warunki darmowych leków, pytania do lekarza</span></div></li>
+        <li><span class="kartka" aria-hidden="true">PDF</span><div><b>Ulgi w PIT dla emeryta, lista do druku</b><span>3 strony · test PIT-40A i tabelka na wydatki z apteki</span></div></li>
+        <li><span class="kartka" aria-hidden="true">PDF</span><div><b>Karta przy Telefonie</b><span>3 strony · hasło rodzinne i 5 zdań, po których się rozłączasz</span></div></li>
+        <li><span class="kartka" aria-hidden="true">PDF</span><div><b>Teczka Życia, lista kontrolna</b><span>4 strony · zakładki segregatora i karta na pierwsze 30 dni</span></div></li>
+      </ul>
+      <p class="bez-maila">Nie masz adresu e-mail? Poproś dziecko lub wnuka, żeby zapisało się za Ciebie i wydrukowało ściągi.</p>
+    </div>
+  </div>
+</section>
+
+<section id="o-mnie" aria-labelledby="h-om">
+  <div class="wrap omnie">
+    <div class="pierscien"><img src="img/oskar-640.webp" srcset="img/oskar-320.webp 320w, img/oskar-640.webp 640w" sizes="(max-width:860px) 280px, 360px" width="640" height="640" alt="Oskar, twórca kanału Złoty Senior" loading="lazy"></div>
+    <div>
+      <h2 id="h-om">Oskar, Złoty Senior</h2>
+      <p class="rola">Jedna osoba, jedna misja: pomagać seniorom żyć lepiej, finansowo, prawnie, po ludzku.</p>
+      <p>Z wykształcenia jestem ekonomistą. Na co dzień pracuję w zupełnie innej branży i właśnie dlatego ten kanał powstał. Widzę przepaść między tym, co mówią eksperci w telewizji, a prostym językiem, którego potrzebują seniorzy przy kuchennym stole.</p>
+      <p>Każdą liczbę sprawdzam w oficjalnych źródłach: ZUS, GUS, MRPiPS, CERT Polska. Mówię tylko to, co naprawdę da się zrobić.</p>
+      <p class="zasada">Jeśli oszukam seniora, nie wróci do mnie.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="stopka">
+  <div class="wrap">
+    <div class="kol">
+      <div>
+        <a class="marka" href="#"><img src="img/logo-96.webp" width="48" height="48" alt="" loading="lazy"><b>Złoty Senior</b></a>
+        <p>Kanał YouTube i poradniki dla seniorów i ich bliskich. Finanse, prawa seniora, zdrowie i praktyczne porady. Prosto, zrozumiale, po ludzku.</p>
+      </div>
+      <div>
+        <h3>Treści</h3>
+        <ul><li><a href="#odcinki">Filmy</a></li><li><a href="#poradniki">Poradniki</a></li><li><a href="#sciagi">Ściągi PDF</a></li><li><a href="#o-mnie">O mnie</a></li></ul>
+      </div>
+      <div>
+        <h3>Kontakt</h3>
+        <ul><li><a href="https://youtube.com/@ZLOTYSENIORTV" rel="noopener">YouTube</a></li><li><a href="https://www.facebook.com/profile.php?id=61574275467782" rel="noopener">Facebook</a></li><li><a href="mailto:kontakt@zlotysenior.pl">kontakt@zlotysenior.pl</a></li></ul>
+      </div>
+    </div>
+    <div class="dol">
+      <span>© 2026 Złoty Senior · Oskar · <a href="#">Polityka prywatności</a> · <a href="#" id="cookies-ust">Ustawienia cookies</a></span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=zlotysenior.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="region" aria-label="Pliki cookies">
+  <p>Strona używa plików cookies do odtwarzania filmów i zapisu na ściągi. Możesz się zgodzić albo wybrać tylko niezbędne.</p>
+  <button class="btn btn-obrys" type="button" data-c="0">Tylko niezbędne</button>
+  <button class="btn btn-pom" type="button" data-c="1">Zgadzam się</button>
+</div>
+<script>
+(function(){var c=document.getElementById('cookies');try{if(localStorage.getItem('zs-cookies'))c.hidden=true}catch(e){}
+c.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('zs-cookies',b.dataset.c)}catch(e){}c.hidden=true});
+document.getElementById('cookies-ust').addEventListener('click',function(e){e.preventDefault();c.hidden=false})})();
+</script>
+<script>
+(function(){
+  var h=document.documentElement,bt=document.querySelectorAll('.litery button');
+  function ustaw(n){h.classList.remove('a2','a3');if(n>1)h.classList.add('a'+n);bt.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.a==n)});try{localStorage.setItem('zs-a',n)}catch(e){}}
+  try{var z=localStorage.getItem('zs-a');if(z)ustaw(+z)}catch(e){}
+  bt.forEach(function(b){b.addEventListener('click',function(){ustaw(+b.dataset.a)})});
+  var bu=document.querySelector('.burger'),mm=document.getElementById('mmenu');
+  bu.addEventListener('click',function(){var o=mm.classList.toggle('otw');bu.setAttribute('aria-expanded',o)});
+  mm.addEventListener('click',function(e){if(e.target.closest('a')){mm.classList.remove('otw');bu.setAttribute('aria-expanded',false)}});
+  var tor=document.querySelector('.tor'),w=document.querySelector('.wstecz'),d=document.querySelector('.dalej'),ile=document.querySelector('.ile'),n=tor.children.length;
+  function krok(){var k=tor.children[1].offsetLeft-tor.children[0].offsetLeft;return k}
+  function ilew(){return Math.max(1,Math.round(tor.clientWidth/krok()))}
+  function odsw(){var k=krok(),i=Math.round(tor.scrollLeft/k),v=ilew();ile.textContent=(i+1)+(v>1?'-'+Math.min(n,i+v):'');w.disabled=tor.scrollLeft<5;d.disabled=tor.scrollLeft+tor.clientWidth>=tor.scrollWidth-5}
+  w.addEventListener('click',function(){tor.scrollBy({left:-krok()*ilew(),behavior:'smooth'})});
+  d.addEventListener('click',function(){tor.scrollBy({left:krok()*ilew(),behavior:'smooth'})});
+  tor.addEventListener('scroll',function(){requestAnimationFrame(odsw)},{passive:true});
+  window.addEventListener('resize',odsw);odsw();
+  var x0,s0,ruch=false,wcis=false;
+  tor.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;wcis=true;ruch=false;x0=e.clientX;s0=tor.scrollLeft});
+  window.addEventListener('pointermove',function(e){if(!wcis)return;var dx=e.clientX-x0;if(Math.abs(dx)>5){ruch=true;tor.classList.add('ciag')}if(ruch)tor.scrollLeft=s0-dx});
+  window.addEventListener('pointerup',function(){if(!wcis)return;wcis=false;tor.classList.remove('ciag');if(ruch){var k=krok();tor.scrollTo({left:Math.round(tor.scrollLeft/k)*k,behavior:'smooth'})}});
+  tor.addEventListener('click',function(e){if(ruch){e.preventDefault();ruch=false}},true);
+  tor.addEventListener('dragstart',function(e){e.preventDefault()});
+})();
+</script>
+</body>
+</html>
